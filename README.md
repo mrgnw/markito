@@ -2,7 +2,6 @@
 
 Browse a folder of markdown files and edit them in your browser, with autosave back to the originals.
 
-[![CI](https://img.shields.io/github/actions/workflow/status/mrgnw/markito/ci.yml?branch=main&style=flat&label=CI)](https://github.com/mrgnw/markito/actions/workflows/ci.yml)
 [![MIT license](https://img.shields.io/github/license/mrgnw/markito?style=flat)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/mrgnw/markito?style=flat)](https://github.com/mrgnw/markito/commits/main/)
 [![Open issues](https://img.shields.io/github/issues/mrgnw/markito?style=flat)](https://github.com/mrgnw/markito/issues)
